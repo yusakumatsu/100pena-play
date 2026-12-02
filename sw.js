@@ -1,7 +1,7 @@
 /* 100ペナ Service Worker(PWA): iPhone/Android のホーム画面に追加した時にオフラインでも起動できるようにする。
    方針: 本体(index.html)はネット優先(更新をすぐ反映)、落ちたらキャッシュ。書体・アイコンはキャッシュ優先。
-   0.10.769-mx58y89x は配信時(deploy_netlify.js)に版で置き換わり、版が変わると古いキャッシュを捨てる。 */
-const VER = '0.10.769-mx58y89x';
+   0.10.769-mx5dvpqb は配信時(deploy_netlify.js)に版で置き換わり、版が変わると古いキャッシュを捨てる。 */
+const VER = '0.10.769-mx5dvpqb';
 const CACHE = '100pena-' + VER;
 const PRECACHE = [
   './index.html', './manifest.webmanifest', /* 11/24 './' は外した (同じ 42MB を 2 回落としていた。ページはネット優先で、落ちた時は './index.html' を返す) */
