@@ -6,4 +6,4 @@
 - English: https://yusakumatsu.github.io/100pena-play/en/
 - 試合だけ: https://yusakumatsu.github.io/100pena-play/live.html
 
-版 v0.10.769 / Swing Maker 版97g235 (2026-12-02)
+版 v0.10.769 / Swing Maker 版97g235 (2026-12-03)
