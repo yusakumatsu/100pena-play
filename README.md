@@ -1,6 +1,6 @@
-# 100 Pena (play build)
+# Pitch & Co. (play build)
 
-100ペナ(開発中の野球経営シミュレーション)を遊ぶための一式です。ソースではなく、組み立て済みのファイルだけを置いています。
+Pitch & Co.(開発中の野球経営シミュレーション)を遊ぶための一式です。ソースではなく、組み立て済みのファイルだけを置いています。
 
 - 日本語版: https://yusakumatsu.github.io/100pena-play/
 - English: https://yusakumatsu.github.io/100pena-play/en/
