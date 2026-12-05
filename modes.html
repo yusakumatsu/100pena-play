@@ -1,27 +1,7 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>100ペナ モード試験ランチャー</title>
-<style>
-  :root{color-scheme:dark}
-  body{margin:0;background:#0b1018;color:#e8f0ff;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-  main{max-width:760px;margin:0 auto;padding:22px 16px 40px}
-  h1{font-size:20px;margin:0 0 4px;color:#ffd766}
-  .sub{color:#9aa6bc;font-size:13px;margin-bottom:18px}
-  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:#121a26;border:1px solid #223047;border-radius:12px;padding:12px 14px;margin-bottom:16px}
-  .opts label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#9aa6bc}
-  .opts select{font:800 14px system-ui,sans-serif;padding:7px 9px;border-radius:8px;border:1px solid #2c3d58;background:#0e141d;color:#fff}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
-  .card{background:#141c2a;border:1px solid #243450;border-radius:14px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}
-  .card h2{margin:0;font-size:17px;display:flex;align-items:center;gap:8px}
-  .card .tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#223047;color:#cdd6e6}
-  .card p{margin:0;font-size:13px;color:#b8c4d8}
-  .card p b{color:#ffd766}
-  .card a{margin-top:auto;display:block;text-align:center;text-decoration:none;font-weight:800;padding:10px 12px;border-radius:10px;background:#e9b949;color:#1a1206}
-  .card a.alt{background:#2b3b58;color:#e8f0ff}
-  .card.zen{border-color:#5a4a1a;background:#1a1810}
-  .note{margin-top:18px;font-size:13px;color:#9aa6bc;border-top:1px solid #223047;padding-top:12px}
-  .note code{background:#0e141d;padding:1px 6px;border-radius:6px;color:#cdd6e6}
-  ul{margin:6px 0 0;padding-left:18px}
+<style>:root{color-scheme:dark}body{margin:0;background:#0b1018;color:#e8f0ff;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:760px;margin:0 auto;padding:22px 16px 40px}h1{font-size:20px;margin:0 0 4px;color:#ffd766}.sub{color:#9aa6bc;font-size:13px;margin-bottom:18px}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:#121a26;border:1px solid #223047;border-radius:12px;padding:12px 14px;margin-bottom:16px}.opts label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#9aa6bc}.opts select{font:800 14px system-ui,sans-serif;padding:7px 9px;border-radius:8px;border:1px solid #2c3d58;background:#0e141d;color:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.card{background:#141c2a;border:1px solid #243450;border-radius:14px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}.card h2{margin:0;font-size:17px;display:flex;align-items:center;gap:8px}.card .tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#223047;color:#cdd6e6}.card p{margin:0;font-size:13px;color:#b8c4d8}.card p b{color:#ffd766}.card a{margin-top:auto;display:block;text-align:center;text-decoration:none;font-weight:800;padding:10px 12px;border-radius:10px;background:#e9b949;color:#1a1206}.card a.alt{background:#2b3b58;color:#e8f0ff}.card.zen{border-color:#5a4a1a;background:#1a1810}.note{margin-top:18px;font-size:13px;color:#9aa6bc;border-top:1px solid #223047;padding-top:12px}.note code{background:#0e141d;padding:1px 6px;border-radius:6px;color:#cdd6e6}ul{margin:6px 0 0;padding-left:18px}
 </style></head>
 <body><main>
   <h1>100ペナ モード試験ランチャー</h1>
@@ -144,26 +124,6 @@
     </ul>
   </div>
 </main>
-<script>
-  (function(){
-    const q=id=>document.getElementById(id);
-    /* Netlify では modes.html / live.html の ASCII 名で置く(スマホで日本語URLを打たずに済む)。手元では 試合だけ.html */
-    const LIVE=/modes\.html$/i.test(location.pathname)?'live_old.html':'試合だけ.html';
-    function build(mode){
-      const p=new URLSearchParams(); p.set('mode',mode);
-      const f=q('pitform').value; if(f) p.set('pitform',f);
-      const bf=q('batform').value; if(bf!=='') p.set('batform',bf);
-      if(q('hrman').value==='0') p.set('hrman','0');
-      const pw=q('power').value; if(pw) p.set('power',pw);
-      const ot=q('oppteam').value; if(ot) p.set('oppteam',ot);
-      return LIVE+'?'+p.toString();
-    }
-    document.querySelectorAll('a[data-mode]').forEach(a=>{
-      a.addEventListener('click',ev=>{ ev.preventDefault(); window.open(build(a.dataset.mode),'_blank','noopener'); });
-    });
-    /* 選択を覚える */
-    ['pitform','batform','hrman','power','oppteam'].forEach(id=>{ try{ const v=localStorage.getItem('modetest_'+id); if(v!=null) q(id).value=v; }catch(e){}
-      q(id).addEventListener('change',()=>{ try{ localStorage.setItem('modetest_'+id,q(id).value); }catch(e){} }); });
-  })();
+<script>(function(){const q=id=>document.getElementById(id);const LIVE=/modes\.html$/i.test(location.pathname)?"live_old.html":"試合だけ.html";function build(mode){const p=new URLSearchParams;p.set("mode",mode);const f=q("pitform").value;if(f)p.set("pitform",f);const bf=q("batform").value;if(bf!=="")p.set("batform",bf);if(q("hrman").value==="0")p.set("hrman","0");const pw=q("power").value;if(pw)p.set("power",pw);const ot=q("oppteam").value;if(ot)p.set("oppteam",ot);return LIVE+"?"+p.toString()}document.querySelectorAll("a[data-mode]").forEach(a=>{a.addEventListener("click",ev=>{ev.preventDefault();window.open(build(a.dataset.mode),"_blank","noopener")})});["pitform","batform","hrman","power","oppteam"].forEach(id=>{try{const v=localStorage.getItem("modetest_"+id);if(v!=null)q(id).value=v}catch(e){}q(id).addEventListener("change",()=>{try{localStorage.setItem("modetest_"+id,q(id).value)}catch(e){}})})})();
 </script>
 </body></html>
