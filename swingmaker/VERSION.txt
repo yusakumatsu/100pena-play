@@ -1,9 +1,10 @@
 Swing Maker (100pena match screen)
-version: 版97g260
+version: 版97g261
 api: 1
-built: 2026-12-05 10:58
-bytes: 19381335
+built: 2026-12-05 13:27
+bytes: 19442887
 minified: yes
 recorded sounds: 48
 penasleep: 1
+nariki: 1
 contract: CONTRACT.md (pena-init / pena-result / pena-hello)
