@@ -6,4 +6,4 @@ Pitch & Co.(開発中の野球経営シミュレーション)を遊ぶための�
 - English: https://yusakumatsu.github.io/100pena-play/en/
 - 試合だけ: https://yusakumatsu.github.io/100pena-play/live.html
 
-版 v0.10.769 / Swing Maker 版97g258 (2026-12-04)
+版 v0.10.769 / Swing Maker 版97g258 (2026-12-05)
